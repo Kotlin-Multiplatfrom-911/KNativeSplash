@@ -39,6 +39,6 @@ jobs:
           ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_IN_MEMORY_KEY_PASSWORD }}
         run: |
           ./gradlew \
-            :knativesplash:publishAndReleaseToMavenCentral \
-            :knativesplash-gradle-plugin:publishAndReleaseToMavenCentral \
+            :knativesplash:publishToMavenCentral \
+            :knativesplash-gradle-plugin:publishToMavenCentral \
             --no-configuration-cache

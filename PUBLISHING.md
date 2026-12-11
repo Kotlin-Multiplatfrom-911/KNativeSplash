@@ -35,8 +35,8 @@ Before publishing `0.1.0`, make sure these four klibs.io requirements match:
 ### Option A: From Local Machine
 ```bash
 ./gradlew \
-  :knativesplash:publishAndReleaseToMavenCentral \
-  :knativesplash-gradle-plugin:publishAndReleaseToMavenCentral \
+  :knativesplash:publishToMavenCentral \
+  :knativesplash-gradle-plugin:publishToMavenCentral \
   --no-configuration-cache
 ```
 

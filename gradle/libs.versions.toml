@@ -7,7 +7,7 @@ junit = "4.13.2"
 klibsIoNotifier = "0.0.1"
 kotlin = "2.4.21"
 kotlinx-browser = "0.6.1"
-mavenPublish = "0.30.0"
+mavenPublish = "0.37.0"
 
 [libraries]
 androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", version.ref = "androidx-splashscreen" }
